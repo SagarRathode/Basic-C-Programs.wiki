@@ -1,4 +1,5 @@
 Welcome to the Basic-C-Programs wiki!
+
 **Example:**
 
 1.Write a c program to check given number is perfect number or not.
